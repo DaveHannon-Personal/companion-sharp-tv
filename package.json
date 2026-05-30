@@ -1,0 +1,14 @@
+{
+    "name": "companion-module-sharp-tv-fb",
+    "version": "0.1.0",
+    "description": "Sharp TV FB module with power-state polling, feedback, and variables.",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"No tests\" && exit 0"
+    },
+    "dependencies": {
+        "@companion-module/base": "^0.6.0"
+    },
+    "author": "davet",
+    "license": "MIT"
+}

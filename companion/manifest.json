@@ -1,0 +1,34 @@
+{
+    "id": "sharp-tv-fb",
+    "name": "Sharp TV FB",
+    "shortname": "Sharp TV FB",
+    "description": "Sharp TV module with power-state polling, feedback, and variables.",
+    "manufacturer": "Sharp",
+    "products": [
+        "TV",
+        "LC-80LE650U"
+    ],
+    "keywords": [
+        "sharp",
+        "tv",
+        "feedback",
+        "power"
+    ],
+    "version": "0.1.0",
+    "license": "MIT",
+    "repository": "git+https://github.com/yourname/companion-module-sharp-tv.git",
+    "bugs": "https://github.com/yourname/companion-module-sharp-tv/issues",
+    "maintainers": [
+        {
+            "name": "dave",
+            "email": ""
+        }
+    ],
+    "legacyIds": [],
+    "runtime": {
+        "type": "node22",
+        "api": "nodejs-ipc",
+        "apiVersion": "0.6.0",
+        "entrypoint": "../index.js"
+    }
+}
