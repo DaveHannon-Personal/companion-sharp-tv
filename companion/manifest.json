@@ -16,8 +16,8 @@
     ],
     "version": "0.1.0",
     "license": "MIT",
-    "repository": "git+https://github.com/yourname/companion-module-sharp-tv.git",
-    "bugs": "https://github.com/yourname/companion-module-sharp-tv/issues",
+    "repository": "git+https://github.com/DaveHannon-Personal/companion-sharp-tv.git",
+    "bugs": "https://github.com/DaveHannon-Personal/companion-sharp-tv/issues",
     "maintainers": [
         {
             "name": "dave",
